@@ -98,6 +98,27 @@
 
 
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -221,6 +242,14 @@
     width: 100%;
     text-align: right;
   }
+  
+  .swiper-slide {
+  background-color: #d3d2cf; /* سفید کرمی */
+  border-radius: 8px; /* اختیاری: گوشه‌های گرد */
+  overflow: hidden; /* برای حفظ گوشه‌های گرد */
+  
+}
+
 </style>
 
 
@@ -282,6 +311,13 @@
 
 
 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 
@@ -296,147 +332,130 @@
 
 
 
-
-
-
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 <div class="jalal3-swiper-nav">
-  <button class="jalal3-prev">قبلی</button>
-  <button class="jalal3-next">بعدی</button>
+  <button class="jalal3-prev">
+    <i class="fas fa-circle-chevron-right"></i>
+  </button>
+  <button class="jalal3-next">
+    <i class="fas fa-circle-chevron-left"></i>
+  </button>
 </div>
 
-
-<div class="containerr">
-  <!-- Slider main container -->
-  <div class="swiper swiper3">
-    <!-- Additional required wrapper -->
+<div class="jalal3-containerr">
+  <div class="swiper jalal3-swiper">
     <div class="swiper-wrapper">
-      <!-- Slides -->
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/04.jpg" alt="">
-        <div class="jalal-text-box1">
-          <p class="jalal-caption4">وبینار 7 راه نجات کسب و کار در بحران امروز ایران</p>
-          <p class="jalal-caption5">محمد مهدی ربانی</p>
-          <p class="jalal-caption6">1٬790٬000 تومان</p>
-        </div>
-
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/05.jpg" alt="">
-        <div class="jalal-text-box1">
-          <p class="jalal-caption4">من مرشد و راهنمای شما نیستم</p>
-          <p class="jalal-caption5">تونی رابینز</p>
-          <p class="jalal-caption6">رایگان</p>
-        </div>
-
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/06.jpg" alt="">
-        <div class="jalal-text-box1">
-          <p class="jalal-caption4">هنر پیدا کردن شغلی که عاشقش هستی</p>
-          <p class="jalal-caption5">محمد مهدی ربانی</p>
-          <p class="jalal-caption6">رایگان</p>
-        </div>
-
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/07.jpg" alt="">
-        <div class="jalal-text-box1">
-          <p class="jalal-caption4">بیست و چهار تکنیک نهایی سازی فروش</p>
-          <p class="jalal-caption5">برایان تریسی</p>
-          <p class="jalal-caption6">رایگان</p>
-        </div>
-
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/08.jpg" alt="">
-        <div class="jalal-text-box1">
-          <p class="jalal-caption4">وبینار کاهش اضطراب و استرس</p>
-          <p class="jalal-caption5">محمد مهدی ربانی</p>
-          <p class="jalal-caption6">رایگان</p>
+      <div class="swiper-slide jalal3-slide">
+        <img class="jalal3-img" src="https://test.zaroori.net/wp-content/uploads/2026/02/04.jpg" alt="">
+        <div class="jalal3-text-box">
+          <p class="jalal3-caption-title">وبینار 7 راه نجات کسب و کار در بحران امروز ایران</p>
+          <p class="jalal3-caption-author">محمد مهدی ربانی</p>
+          <p class="jalal3-caption-price">1٬790٬000 تومان</p>
         </div>
       </div>
-
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/09.jpg" alt="">
-        <div class="jalal-text-box1">
-          <p class="jalal-caption4">وبینار کاهش اضطراب و استرس</p>
-          <p class="jalal-caption5">محمد مهدی ربانی</p>
-          <p class="jalal-caption6">رایگان</p>
+      <div class="swiper-slide jalal3-slide">
+        <img class="jalal3-img" src="https://test.zaroori.net/wp-content/uploads/2026/02/05.jpg" alt="">
+        <div class="jalal3-text-box">
+          <p class="jalal3-caption-title">من مرشد و راهنمای شما نیستم</p>
+          <p class="jalal3-caption-author">تونی رابینز</p>
+          <p class="jalal3-caption-price">رایگان</p>
         </div>
       </div>
-      ...
+      <div class="swiper-slide jalal3-slide">
+        <img class="jalal3-img" src="https://test.zaroori.net/wp-content/uploads/2026/02/06.jpg" alt="">
+        <div class="jalal3-text-box">
+          <p class="jalal3-caption-title">هنر پیدا کردن شغلی که عاشقش هستی</p>
+          <p class="jalal3-caption-author">محمد مهدی ربانی</p>
+          <p class="jalal3-caption-price">رایگان</p>
+        </div>
+      </div>
+      <div class="swiper-slide jalal3-slide">
+        <img class="jalal3-img" src="https://test.zaroori.net/wp-content/uploads/2026/02/07.jpg" alt="">
+        <div class="jalal3-text-box">
+          <p class="jalal3-caption-title">بیست و چهار تکنیک نهایی سازی فروش</p>
+          <p class="jalal3-caption-author">برایان تریسی</p>
+          <p class="jalal3-caption-price">رایگان</p>
+        </div>
+      </div>
+      <div class="swiper-slide jalal3-slide">
+        <img class="jalal3-img" src="https://test.zaroori.net/wp-content/uploads/2026/02/08.jpg" alt="">
+        <div class="jalal3-text-box">
+          <p class="jalal3-caption-title">وبینار کاهش اضطراب و استرس</p>
+          <p class="jalal3-caption-author">محمد مهدی ربانی</p>
+          <p class="jalal3-caption-price">رایگان</p>
+        </div>
+      </div>
+      <div class="swiper-slide jalal3-slide">
+        <img class="jalal3-img" src="https://test.zaroori.net/wp-content/uploads/2026/02/09.jpg" alt="">
+        <div class="jalal3-text-box">
+          <p class="jalal3-caption-title">وبینار کاهش اضطراب و استرس</p>
+          <p class="jalal3-caption-author">محمد مهدی ربانی</p>
+          <p class="jalal3-caption-price">رایگان</p>
+        </div>
+      </div>
     </div>
-    <!-- If we need pagination -->
-    <!-- این همون نقطه هایی هست که زیر اسلایدها قرار داره -->
-    <!-- <div class="swiper-pagination"></div> -->
-
-    <!-- If we need navigation buttons -->
-    <!-- <div class="swiper-button-prev"></div> -->
-    <!-- <div class="swiper-button-next"></div> -->
-
-    <!-- If we need scrollbar -->
-    <!-- زیر اسلایدها یک خطی نشون میده که الان کجا هستیم -->
-    <!-- <div class="swiper-scrollbar"></div> -->
   </div>
 </div>
 
 <style>
-  .containerr {
+  /* ===== استایل‌های ایزوله شده برای جلال ۳ ===== */
+  .jalal3-containerr {
     width: 100%;
     max-width: 1600px;
     height: 400px;
     margin: auto;
+    position: relative;
   }
 
-  .swiper .swiper-slide .swiperimg {
+  .jalal3-swiper {
     width: 100%;
-    height: 70%;
-    object-fit: contain;
-    /* این بالایی خیلی مهمه */
+    height: 100%;
   }
 
-  .swiperimg {
+  .jalal3-slide {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .jalal3-img {
     width: 100%;
     height: 250px;
     object-fit: contain;
   }
 
-  .swiper {
+  .jalal3-text-box {
     width: 100%;
-    /* height: 300px; */
+    text-align: right;
+    padding: 10px 0;
   }
 
-
-  .jalal-caption4 {
+  .jalal3-caption-title {
     text-align: right;
     margin-top: 10px;
     font-size: 16px;
     font-weight: bold;
+    color: #333;
   }
 
-  .jalal-caption5 {
+  .jalal3-caption-author {
     text-align: right;
     margin-top: 10px;
     font-size: 12px;
+    color: #666;
   }
 
-  .jalal-caption6 {
+  .jalal3-caption-price {
     text-align: left;
     margin-top: 10px;
     font-size: 17px;
     font-weight: bold;
+    color: #333;
   }
 
-  .jalal-text-box1 {
-    width: 100%;
-    text-align: right;
-  }
-
-
-
-   .jalal3-swiper-nav {
+  /* نویگیشن */
+  .jalal3-swiper-nav {
     display: flex;
     justify-content: center;
     margin-bottom: 10px;
@@ -444,39 +463,53 @@
 
   .jalal3-prev,
   .jalal3-next {
-    padding: 10px 20px;
-    background-color: #007bff;
-    color: #fff;
+    background: transparent;
+    color: #333;
     border: none;
     cursor: pointer;
-    border-radius: 8px;
-    font-size: 20px; /* اندازه آیکون */
-    font-weight: bold;
-    transition: background-color 0.3s, transform 0.2s;
+    border-radius: 50%;
+    font-size: 40px;
+    padding: 0;
     margin: 10px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
   }
 
   .jalal3-prev:hover,
   .jalal3-next:hover {
-    background-color: #0056b3;
-    transform: scale(1.1); /* کمی بزرگ شدن روی هاور */
+    background: transparent;
+    color: #007bff;
+    transform: scale(1.2);
+    background: none;
+  }
+
+  .jalal3-prev i,
+  .jalal3-next i {
+    font-size: 40px;
+    line-height: 1;
+  }
+
+  /* ریست استایل‌های swiper پیشفرض برای این کامپوننت */
+  .jalal3-swiper .swiper-button-prev,
+  .jalal3-swiper .swiper-button-next,
+  .jalal3-swiper .swiper-pagination,
+  .jalal3-swiper .swiper-scrollbar {
+    display: none;
   }
 </style>
 
-
-
 <script>
-  const swiper3 = new Swiper('.swiper3', {
+  const jalal3Swiper = new Swiper('.jalal3-swiper', {
     direction: 'horizontal',
     loop: true,
     speed: 1000,
-    // autoplay: {
-    //   delay: 1000,
-    // },
     slidesPerView: 1,
     spaceBetween: 30,
     centeredSlides: true,
-
 
     breakpoints: {
       640: {
@@ -487,31 +520,16 @@
       },
     },
 
-
-
-
-    // If we need pagination
-    pagination: {
-      el: '.swiper-pagination',
-    },
-
-    // Navigation arrows
     navigation: {
       nextEl: '.jalal3-next',
       prevEl: '.jalal3-prev',
     },
-    // And if we need scrollbar
-    scrollbar: {
-      el: '.swiper-scrollbar',
-    },
 
     on: {
       slideChange: function () {
-        console.log("slide change...");
+        console.log("jalal3 slide change...");
       }
     }
-
-
   });
 </script>
 
@@ -522,6 +540,18 @@
 
 
 
+
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 
@@ -535,161 +565,155 @@
 
 
 <div class="containerr">
-  <!-- Slider main container -->
-  <div class="swiper swiper4">
-    <!-- Additional required wrapper -->
-    <div class="swiper-wrapper">
-      <!-- Slides -->
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/11.webp" alt="">
-        <div class="jalal-text-box2">
-          <p class="jalal-caption7"> چهار شنبه 30 مهر 1404 📅</p>
-          <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
-        </div>
+    <!-- Slider main container -->
+    <div class="swiper swiper4">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+                <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/11.webp" alt="">
+                <div class="jalal-text-box2">
+                    <p class="jalal-caption7"> شنبه 30 مهر 1404 📅</p>
+                    <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
+                </div>
 
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/12.webp" alt="">
-        <div class="jalal-text-box2">
-          <p class="jalal-caption7"> چهار شنبه 30 مهر 1404 📅</p>
-          <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
-        </div>
+            </div>
+            <div class="swiper-slide">
+                <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/12.webp" alt="">
+                <div class="jalal-text-box2">
+                    <p class="jalal-caption7"> یک شنبه 30 مهر 1404 📅</p>
+                    <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
+                </div>
 
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/13.webp" alt="">
-        <div class="jalal-text-box2">
-          <p class="jalal-caption7"> چهار شنبه 30 مهر 1404 📅</p>
-          <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
-        </div>
+            </div>
+            <div class="swiper-slide">
+                <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/13.webp" alt="">
+                <div class="jalal-text-box2">
+                    <p class="jalal-caption7"> دو شنبه 30 مهر 1404 📅</p>
+                    <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
+                </div>
 
-      </div>
-      <div class="swiper-slide">
-        <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/14.webp" alt="">
-        <div class="jalal-text-box2">
-          <p class="jalal-caption7"> چهار شنبه 30 مهر 1404 📅</p>
-          <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
-        </div>
+            </div>
+            <div class="swiper-slide">
+                <img class="swiperimg" src="https://test.zaroori.net/wp-content/uploads/2026/02/14.webp" alt="">
+                <div class="jalal-text-box2">
+                    <p class="jalal-caption7"> سه شنبه 30 مهر 1404 📅</p>
+                    <p class="jalal-caption8">راه‌های کسب درآمد از کوچینگ! روش‌های عملی پول درآوردن</p>
+                </div>
 
-      </div>
-      ...
+            </div>
+
+        </div>
+        <!-- If we need pagination -->
+        <!-- این همون نقطه هایی هست که زیر اسلایدها قرار داره -->
+        <!-- <div class="swiper-pagination"></div> -->
+
+        <!-- If we need navigation buttons -->
+        <!-- <div class="swiper-button-prev"></div> -->
+        <!-- <div class="swiper-button-next"></div> -->
+
+        <!-- If we need scrollbar -->
+        <!-- زیر اسلایدها یک خطی نشون میده که الان کجا هستیم -->
+        <div class="swiper-scrollbar"></div>
     </div>
-    <!-- If we need pagination -->
-    <!-- این همون نقطه هایی هست که زیر اسلایدها قرار داره -->
-    <!-- <div class="swiper-pagination"></div> -->
-
-    <!-- If we need navigation buttons -->
-    <!-- <div class="swiper-button-prev"></div> -->
-    <!-- <div class="swiper-button-next"></div> -->
-
-    <!-- If we need scrollbar -->
-    <!-- زیر اسلایدها یک خطی نشون میده که الان کجا هستیم -->
-    <div class="swiper-scrollbar"></div>
-  </div>
 </div>
 
+
 <style>
-  .containerr {
-    width: 100%;
-    max-width: 1600px;
-    height: 400px;
-    margin: auto;
-  }
 
-  .swiper .swiper-slide .swiperimg {
-    width: 100%;
-    height: 70%;
-    object-fit: contain;
-    /* این بالایی خیلی مهمه */
-  }
+    .containerr {
+        width: 100%;
+        max-width: 1600px;
+        height: 400px;
+        margin: auto;
+    }
 
-  .swiperimg {
-    width: 100%;
-    height: 250px;
-    object-fit: contain;
-  }
+    .swiper .swiper-slide .swiperimg {
+        width: 100%;
+        height: 70%;
+        object-fit: contain;
+        /* این بالایی خیلی مهمه */
+    }
 
-  .swiper {
-    width: 100%;
-    /* height: 300px; */
-  }
+    .swiperimg {
+        width: 100%;
+        height: 250px;
+        object-fit: contain;
+    }
+
+    .swiper {
+        width: 100%;
+        /* height: 300px; */
+    }
 
 
-  .jalal-caption7 {
-    text-align: right;
-    margin-top: 10px;
-    font-size: 16px;
-    font-weight: bold;
-  }
+    .jalal-caption7 {
+        text-align: right;
+        margin-top: 10px;
+        font-size: 16px;
+        font-weight: bold;
+    }
 
-  .jalal-caption8 {
-    text-align: right;
-    margin-top: 10px;
-    font-size: 12px;
-  }
+    .jalal-caption8 {
+        text-align: right;
+        margin-top: 10px;
+        font-size: 12px;
+    }
 
-  .jalal-text-box1 {
-    width: 100%;
-    text-align: right;
-  }
+    .jalal-text-box1 {
+        width: 100%;
+        text-align: right;
+    }
 </style>
 
 
 
 <script>
-  const swiper4 = new Swiper('.swiper4', {
-    direction: 'horizontal',
-    loop: true,
-    speed: 1000,
-    // autoplay: {
-    //   delay: 1000,
-    // },
-    slidesPerView: 1,
-    spaceBetween: 30,
-    centeredSlides: true,
+    const swiper4 = new Swiper('.swiper4', {
+        direction: 'horizontal',
+        loop: true,
+        speed: 1000,
+        // autoplay: {
+        //   delay: 1000,
+        // },
+        slidesPerView: 1,
+        spaceBetween: 30,
+        // centeredSlides: true,
 
 
-    breakpoints: {
-      640: {
-        slidesPerView: 2,
-      },
-      960: {
-        slidesPerView: 3,
-      },
-    },
+        breakpoints: {
+            640: {
+                slidesPerView: 2,
+            },
+            960: {
+                slidesPerView: 3,
+            },
+        },
 
 
 
 
-    // If we need pagination
-    pagination: {
-      el: '.swiper-pagination',
-    },
+        // If we need pagination
+        pagination: {
+            el: '.swiper-pagination',
+        },
 
-    // Navigation arrows
-    navigation: {
-      nextEl: '.swiper-button-next',
-      prevEl: '.swiper-button-prev',
-    },
-    // And if we need scrollbar
-    scrollbar: {
-      el: '.swiper-scrollbar',
-    },
+        // Navigation arrows
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        // And if we need scrollbar
+        scrollbar: {
+            el: '.swiper-scrollbar',
+        },
 
-    on: {
-      slideChange: function () {
-        console.log("slide change...");
-      }
-    }
+        on: {
+            slideChange: function () {
+                console.log("slide change...");
+            }
+        }
 
 
-  });
+    });
 </script>
-
-
-
-
-
-
-
-
