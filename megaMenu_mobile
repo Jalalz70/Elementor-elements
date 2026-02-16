@@ -1,0 +1,293 @@
+<style>
+body {
+    margin: 0;
+    font-family: "Vazir", sans-serif;
+    direction: rtl;
+    background-color: #f7f7f7;
+}
+
+/* wrapper دکمه */
+.menu-wrapper-jalal-megamenu-1 {
+    position: relative;
+    z-index: 1003;
+}
+
+/* دکمه منو */
+.menu-btn-jalal-megamenu-1 {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* بک‌دراپ */
+.backdrop-jalal-megamenu-1 {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+}
+
+.backdrop-jalal-megamenu-1.show-jalal-megamenu-1 {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* منوی کناری */
+.side-menu-jalal-megamenu-1 {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 20%;
+    height: 100vh;
+    background: #fff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    z-index: 1001;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.side-menu-jalal-megamenu-1.open-jalal-megamenu-1 {
+    transform: translateX(0);
+}
+
+/* دکمه بستن داخل منو */
+.menu-close-btn-jalal-megamenu-1 {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 1002;
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+.menu-close-btn-jalal-megamenu-1 button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* آیتم منو */
+.menu-item-jalal-megamenu-1 {
+    margin-top: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #333;
+}
+
+/* زیرمنو */
+.submenu-jalal-megamenu-1 {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    margin-right: 15px;
+}
+
+.submenu-jalal-megamenu-1.open-jalal-megamenu-1 {
+    max-height: 600px;
+}
+
+.submenu-jalal-megamenu-1 a {
+    display: block;
+    padding: 8px 0;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.submenu-jalal-megamenu-1 a:hover {
+    color: #007bff;
+}
+
+/* آیکن */
+.icon-jalal-megamenu-1 {
+    transition: transform 0.3s ease;
+}
+
+.icon-jalal-megamenu-1.rotate-jalal-megamenu-1 {
+    transform: rotate(90deg);
+}
+
+/* بخش پایین منو */
+.menu-footer-jalal-megamenu-1 {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: center;
+}
+
+.menu-footer-jalal-megamenu-1 img {
+    width: 50%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.menu-footer-jalal-megamenu-1 p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.8;
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+    .side-menu-jalal-megamenu-1 {
+        width: 80%;
+    }
+}
+</style>
+
+<!-- دکمه باز کردن منو -->
+<div class="menu-wrapper-jalal-megamenu-1">
+    <button class="menu-btn-jalal-megamenu-1" id="menuBtn-jalal-megamenu-1">
+        &#9776;
+    </button>
+</div>
+
+<!-- بک‌دراپ -->
+<div class="backdrop-jalal-megamenu-1" id="backdrop-jalal-megamenu-1"></div>
+
+<!-- منوی کناری -->
+<div class="side-menu-jalal-megamenu-1" id="sideMenu-jalal-megamenu-1">
+
+    <!-- دکمه بستن منو -->
+    <div class="menu-close-btn-jalal-megamenu-1">
+        <button id="closeMenuBtn-jalal-megamenu-1">&#9776;</button>
+    </div>
+
+    <!-- دوره‌های آموزشی -->
+    <div class="menu-item-jalal-megamenu-1">
+        <span>دوره‌های آموزشی</span>
+        <span class="icon-jalal-megamenu-1">&#9654;</span>
+    </div>
+    <div class="submenu-jalal-megamenu-1">
+        <a href="#">دوره ورود به صنعت فشن</a>
+        <a href="#">دوره رزومه و کاورلتر</a>
+        <a href="#">تحلیل فشن شو و ترند</a>
+        <a href="#">اکسل برای فشن</a>
+        <a href="#">نویسندگی فشن</a>
+        <a href="#">تمرکز روی گرفتن کار و اینترنشیپ در فشن</a>
+    </div>
+
+    <!-- مقالات آموزشی -->
+    <div class="menu-item-jalal-megamenu-1">
+        <span>مقالات آموزشی (بلاگ)</span>
+        <span class="icon-jalal-megamenu-1">&#9654;</span>
+    </div>
+    <div class="submenu-jalal-megamenu-1">
+        <a href="#">مسیر شغلی در فشن</a>
+        <a href="#">اینترنشیپ و استخدام</a>
+        <a href="#">مهارت‌های مورد نیاز فشن</a>
+        <a href="#">هفته فشن به عنوان فرصت شغلی</a>
+        <a href="#">ساخت پرتفلیو</a>
+    </div>
+
+    <!-- Fashion Career Resources -->
+    <div class="menu-item-jalal-megamenu-1">
+        <span>Fashion Career Resources</span>
+        <span class="icon-jalal-megamenu-1">&#9654;</span>
+    </div>
+    <div class="submenu-jalal-megamenu-1">
+        <a href="#">راهنمای دپارتمان‌های فشن</a>
+        <a href="#">چک‌لیست‌ها</a>
+    </div>
+
+    <!-- آکادمی -->
+    <div class="menu-item-jalal-megamenu-1">
+        <span>آکادمی</span>
+        <span class="icon-jalal-megamenu-1">&#9654;</span>
+    </div>
+    <div class="submenu-jalal-megamenu-1">
+        <a href="#">برنامه‌های ساخت پورتفولیو</a>
+        <a href="#">شبیه‌ساز اینترنشیپ</a>
+        <a href="#">ورکشاپ‌های عملی</a>
+    </div>
+
+    <!-- پادکست -->
+    <div class="menu-item-jalal-megamenu-1">
+        <span>پادکست</span>
+        <span class="icon-jalal-megamenu-1">&#9654;</span>
+    </div>
+    <div class="submenu-jalal-megamenu-1">
+        <a href="#">مسیر شغلی فشن</a>
+        <a href="#">تجربه‌های صنعت</a>
+        <a href="#">نکات ورود به برندهای لوکس</a>
+    </div>
+
+    <!-- کتاب -->
+    <div class="menu-item-jalal-megamenu-1">
+        <span>کتاب</span>
+        <span class="icon-jalal-megamenu-1">&#9654;</span>
+    </div>
+    <div class="submenu-jalal-megamenu-1">
+        <a href="#">ورود به صنعت فشن</a>
+        <a href="#">استراتژی گرفتن شغل</a>
+    </div>
+
+    <!-- فوتر -->
+    <div class="menu-footer-jalal-megamenu-1">
+        <a href="#">
+            <img src="https://test.zaroori.net/wp-content/uploads/2026/02/469743801_1091041628988689_2671123404988577300_n.jpg" alt="">
+        </a>
+        <p>
+            سلام، من ماریا فرهمند هستم.
+            مدرس و منتور مسیر شغلی در صنعت مد و فشن.
+            اینجا کنار هم، یک نقشه واقعی برای ورود و رشد شما در صنعت فشن می‌سازیم.
+        </p>
+    </div>
+
+</div>
+
+<script>
+(function () {
+
+    const menuBtn = document.getElementById('menuBtn-jalal-megamenu-1');
+    const closeMenuBtn = document.getElementById('closeMenuBtn-jalal-megamenu-1');
+    const sideMenu = document.getElementById('sideMenu-jalal-megamenu-1');
+    const backdrop = document.getElementById('backdrop-jalal-megamenu-1');
+
+    function openMenu() {
+        sideMenu.classList.add('open-jalal-megamenu-1');
+        backdrop.classList.add('show-jalal-megamenu-1');
+    }
+
+    function closeMenu() {
+        sideMenu.classList.remove('open-jalal-megamenu-1');
+        backdrop.classList.remove('show-jalal-megamenu-1');
+    }
+
+    menuBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        openMenu();
+    });
+
+    closeMenuBtn.addEventListener('click', closeMenu);
+    backdrop.addEventListener('click', closeMenu);
+
+    sideMenu.addEventListener('click', function (e) {
+        e.stopPropagation();
+    });
+
+    const menuItems = sideMenu.querySelectorAll('.menu-item-jalal-megamenu-1');
+
+    menuItems.forEach(item => {
+        item.addEventListener('click', function () {
+            const submenu = item.nextElementSibling;
+            const icon = item.querySelector('.icon-jalal-megamenu-1');
+
+            submenu.classList.toggle('open-jalal-megamenu-1');
+            icon.classList.toggle('rotate-jalal-megamenu-1');
+        });
+    });
+
+})();
+</script>
